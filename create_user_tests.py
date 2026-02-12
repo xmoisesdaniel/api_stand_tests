@@ -1,6 +1,6 @@
 import sender_stand_request
 import data
-
+#ESto es una prueba de sincro con el push
 #nueva funcion para la lista de comprobación
 # esta función cambia los valores en el parámetro "firstName"
 def get_user_body(first_name):
